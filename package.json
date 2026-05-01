@@ -1,0 +1,22 @@
+{
+  "name": "backend-blog-api",
+  "version": "1.0.0",
+  "description": "Complete Backend Blog Topics API using Node.js, Express, and MVC structure.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "blog",
+    "api",
+    "mvc"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
